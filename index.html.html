@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D&S Fashion Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(270deg, #a64ac9, #f5f0ff, #b47ede);
+      background-size: 600% 600%;
+      color: #fff;
+    }
+
+    @keyframes gradientMove {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      text-align: center;
+      padding: 20px;
+      font-size: 2.5em;
+      font-weight: bold;
+      color: white;
+      text-shadow: 2px 2px 10px #6a1b9a;
+    }
+
+    marquee {
+      font-size: 1.2em;
+      color: #fff;
+      background: rgba(106, 27, 154, 0.8);
+      padding: 10px 0;
+      font-weight: bold;
+      border-top: 2px solid #fff;
+      border-bottom: 2px solid #fff;
+    }
+
+    .product-section {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .product-card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .product-card img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-bottom: 2px solid #fff;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h3 {
+      margin: 10px 0;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .price {
+      color: #ffe6ff;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    .shop-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      color: #fff;
+      background: #a64ac9;
+      border: none;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      box-shadow: 0 0 20px #fff, 0 0 40px #a64ac9;
+      transition: all 0.3s ease-in-out;
+    }
+
+    .shop-btn:hover {
+      background: white;
+      color: #a64ac9;
+      box-shadow: 0 0 25px #fff, 0 0 50px #a64ac9;
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: rgba(106, 27, 154, 0.9);
+      color: white;
+      font-weight: 500;
+    }
+
+    @media screen and (max-width: 600px) {
+      header { font-size: 2em; }
+      .product-card img { height: 200px; }
+    }
+  </style>
+</head>
+<body>
+  <header>💜 D&S BEAUTI FASHION STORE 💜</header>
+
+  <marquee>✨ We Give The Best Affordable Prices ✨</marquee>
+
+  <section class="product-section">
+    <div class="product-card">
+      <img src="https://i.imgur.com/4K0bQqS.jpg" alt="Red Dress">
+      <div class="product-info">
+        <h3>Elegant Red Dress</h3>
+        <p class="price">$45.99</p>
+        <a href="https://wa.me/2349012345678?text=Hi!%20I'm%20interested%20in%20the%20Elegant%20Red%20Dress%20for%20$45.99" class="shop-btn" target="_blank">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.imgur.com/WnUjzTC.jpg" alt="Blue Dress">
+      <div class="product-info">
+        <h3>Blue Satin Dress</h3>
+        <p class="price">$59.99</p>
+        <a href="https://wa.me/2349012345678?text=Hi!%20I'm%20interested%20in%20the%20Blue%20Satin%20Dress%20for%20$59.99" class="shop-btn" target="_blank">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.imgur.com/8zAEXfA.jpg" alt="White Heels">
+      <div class="product-info">
+        <h3>Classic White Heels</h3>
+        <p class="price">$39.99</p>
+        <a href="https://wa.me/2349012345678?text=Hi!%20I'm%20interested%20in%20the%20Classic%20White%20Heels%20for%20$39.99" class="shop-btn" target="_blank">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.imgur.com/8XQWOSy.jpg" alt="Sneakers">
+      <div class="product-info">
+        <h3>Trendy Sneakers</h3>
+        <p class="price">$49.99</p>
+        <a href="https://wa.me/2349012345678?text=Hi!%20I'm%20interested%20in%20the%20Trendy%20Sneakers%20for%20$49.99" class="shop-btn" target="_blank">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.imgur.com/h9E0nFZ.jpg" alt="Black Dress">
+      <div class="product-info">
+        <h3>Black Party Dress</h3>
+        <p class="price">$69.99</p>
+        <a href="https://wa.me/2349012345678?text=Hi!%20I'm%20interested%20in%20the%20Black%20Party%20Dress%20for%20$69.99" class="shop-btn" target="_blank">Shop Now</a>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <img src="https://i.imgur.com/kKyDe3r.jpg" alt="Red Heels">
+      <div class="product-info">
+        <h3>Stylish Red Heels</h3>
+        <p class="price">$42.50</p>
+        <a href="https://wa.me/2349012345678?text=Hi!%20I'm%20interested%20in%20the%20Stylish%20Red%20Heels%20for%20$42.50" class="shop-btn" target="_blank">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 D&S Beauti Fashion Store | Designed with 💜 and Style by Folasewa
+  </footer>
+</body>
+</html>
